@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="100" viewBox="0 0 200 100">
-  <rect width="200" height="100" fill="#101018"/>
-  <rect x="10" y="10" width="80" height="80" fill="#ff0080"/>
-  <image x="100" y="10" width="80" height="80" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAIAQMAAAD+wSzIAAAABlBMVEX///+/v7+jQ3Y5AAAADklEQVQI12P4AIX8EAgALgAD/aNpbtEAAAAASUVORK5CYII="/>
-  <text x="100" y="95" fill="#00ffcc" font-family="monospace" font-size="12">raster test</text>
-</svg>
