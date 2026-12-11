@@ -89,3 +89,21 @@ tools/build_windows.sh    # cross compile for Windows with mingw-w64
 
 See `docs/BUILD.md` for the details and `docs/ANALYSIS.md` for the comparison with the
 original plugin and the breakdown of the promo video.
+
+## The build inside the repository
+
+The prebuilt Windows package is committed to this repository as base64 chunks in
+`dist/windows-x64/part-XX.b64` (the GitHub contents API only accepts text).
+`tools/unpack_windows_build.py` and `tools/unpack_windows_build.ps1` join the chunks,
+decode them and verify the result:
+
+```bash
+python3 tools/unpack_windows_build.py
+```
+
+```
+fdfeb1a91bdf3c0975bd2d087a623b4afcf1368a7704a0ec8eec9902406955f4  KickBuilder-Windows-x64.zip
+```
+
+The archive contains `Kick Builder.vst3` (the VST3 bundle), `Standalone/Kick Builder.exe`
+and the README. The same archive is attached to the GitHub release of this repository.
