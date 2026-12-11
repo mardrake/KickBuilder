@@ -1,0 +1,132 @@
+# Kick Builder (open source)
+
+Techno kick generator plugin (VST3) inspired by the commercial *Teknovault Kick Builder*.
+Style driven randomisation, six stacked kick parts, a nine module FX rack, beat synced
+length, key detection, auto gain and a live visualiser.
+
+![GUI](docs/images/gui.png)
+
+> A detailed breakdown of the original plugin and the promo video - including a
+> feature-by-feature comparison - is in [docs/ANALYSIS.md](docs/ANALYSIS.md).
+
+## What it does
+
+* **9 techno sub-genres with their own rules** - Free Build, Rumble, Reverse Bass, Industrial,
+  Psy, Schranz, Rumble Clean, Newstyle, Rawstyle. Every style defines which kick parts are
+  active, the tuning/decay/click/drive ranges and the default FX chain.
+* **6 kick part slots** - SUB, PUNCH, CRUNCH, RUMBLE, TOP, ENHANCER. Each slot has its own
+  volume, pitch, stretch, mute, solo and lock switch, and can be replaced with your own WAV.
+* **Randomise with rules** - locked parts stay, solo/mute survive the roll.
+* **Chaos layers** - up to four extra rolls on top, with pitch, stretch, FX chain and preset
+  randomisation.
+* **9 FX modules, freely reorderable** - Distortion, Equalizer, Mid/Side EQ, Kick Shaper,
+  Transient Shaper, Finalizer, Multiband, Filters, Convolver. Each module has its own mix,
+  presets, on/off and can be moved up/down in the chain.
+* **Visualiser** - SUM (dry), POST (after the rack), CLIP (with clip indicator), FULL/MID/SIDE
+  stereo views plus a draggable frequency band (ALL / SUB / BODY / NO SUB).
+* **Key detection** - the fundamental of the rendered kick is detected and shown as a note.
+* **Auto gain** - every roll lands at 0 dBFS.
+* **Beat handling** - kick length of 1 beat or full sample, BPM stretch, keep pitch or repitch,
+  tempo follow, and an align blend that pulls the part transients together.
+
+## Releases
+
+Prebuilt Windows binaries (VST3 bundle and the standalone app) are attached to the
+Releases page of this repository. They are built with the JUCE 7 release, because
+JUCE 8 needs a Windows SDK header that mingw-w64 does not ship.
+
+## Build
+
+```bash
+git clone <this repo> && cd kickbuilder
+tools/fetch_deps.sh          # clones JUCE 8.0.4 into third_party/
+tools/build_linux.sh         # or tools/build_windows.sh
+```
+
+See [docs/BUILD.md](docs/BUILD.md) for Windows, macOS and Linux instructions, including
+cross compilation from Linux.
+
+## Install
+
+* **Windows**: copy `Kick Builder.vst3` to `C:\Program Files\Common Files\VST3\`
+  and rescan the plug-ins. The binary has no external dependencies - it only imports
+  system DLLs.
+* **Linux**: copy `Kick Builder.vst3` to `~/.vst3/`
+
+The plugin is a MIDI synth: plug it into a track, hit a key and you get the current kick.
+Press **ROLL** in the GUI to generate a new one.
+
+Windows is the platform the released binaries are built and tested on. Linux and macOS
+builds are possible from source (see [docs/BUILD.md](docs/BUILD.md)).
+
+### Diagnostics in the interface
+
+The second row of the header shows what the plugin sees, which makes problems easy
+to localise: `MIDI n` counts the note-ons that arrived from the host, `48.0k 512 2ch`
+shows the sample rate, the block size and the channel count the host passes in, and
+`OUT` is the peak level of the last output block.
+
+## Command line tool
+
+`kb_cli` renders the engine without a DAW:
+
+```bash
+kb_cli styles                       # list the techno styles
+kb_cli render --style 3 --out k.wav # render one kick
+kb_cli demo --out ./out             # render one kick per style
+kb_cli analyse --in k.wav           # peak / rms / body frequency / note
+```
+
+## Python analysis
+
+```bash
+python3 python/kb_analysis.py render --out out --plot
+```
+
+renders every style, measures it and writes waveform/spectrum plots plus `report.json`.
+
+## Tests
+
+```bash
+g++ -O2 -std=c++17 -o kb_test tools/kb_test.cpp core/*.cpp && ./kb_test
+```
+
+checks the phase vocoder (pitch/length/level), all nine styles, auto gain and key detection.
+
+```bash
+cmake --build build --target kb_plugin_test
+./build/kb_plugin_test_artefacts/Release/kb_plugin_test \
+    "build/KickBuilder_artefacts/Release/VST3/Kick Builder.vst3"
+```
+
+renders a kick through the plugin processor, prints the parameter values and checks that the
+built bundle exports a valid VST3 factory.
+
+## Documentation
+
+* [docs/ANALYSIS.md](docs/ANALYSIS.md) - analysis of the original Teknovault plugin and video
+* [docs/BUILD.md](docs/BUILD.md) - build instructions for Windows, macOS and Linux
+
+## Layout
+
+```
+core/     portable C++17 DSP engine (no JUCE, no dependencies)
+plugin/   JUCE processor + full GUI
+standalone/ standalone application
+tools/    CLI, tests, build scripts
+python/   analysis helpers
+docs/     analysis of the original plugin, build notes
+```
+
+## Licence
+
+**AGPLv3** - the licence of the JUCE framework this plugin is built on. JUCE is dual
+licensed (AGPLv3 for open source use or a commercial JUCE licence), so a public build
+of this plugin has to be distributed under AGPLv3 as well.
+
+The DSP core in `core/` is plain C++17 without any JUCE dependency and carries no
+restriction from the framework, so it can be reused in other projects under the
+terms you like.
+
+Prebuilt binaries of this repository are released under the same AGPLv3 terms, with
+the corresponding source code.

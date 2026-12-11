@@ -1,0 +1,30 @@
+# build output
+build/
+build-*/
+out/
+artefacts/
+*.toolchain.cmake
+
+# fetched dependencies (tools/fetch_deps.sh clones JUCE here)
+third_party/
+
+# compiled objects and binaries
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+
+# rendered audio from the analysis scripts
+*.wav
+!docs/**/*.wav
+
+# editors and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
