@@ -4,7 +4,11 @@ Techno kick generator plugin (VST3) inspired by the commercial *Teknovault Kick 
 Style driven randomisation, six stacked kick parts, a nine module FX rack, beat synced
 length, key detection, auto gain and a live visualiser.
 
-![GUI](docs/images/gui.png)
+[![License: AGPL-3.0](https://img.shields.io/badge/licence-AGPL--3.0-7419ea)](LICENSE)
+[![VST3](https://img.shields.io/badge/VST3-Windows%20x64-38d39f)](docs/BUILD.md)
+[![JUCE](https://img.shields.io/badge/JUCE-7%20%2F%208-b14df0)](docs/BUILD.md)
+
+![Kick Builder interface](docs/images/gui.svg)
 
 > A detailed breakdown of the original plugin and the promo video - including a
 > feature-by-feature comparison - is in [docs/ANALYSIS.md](docs/ANALYSIS.md).
