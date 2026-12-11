@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect width="1400" height="900" fill="#14101a"/>
+<rect x="0" y="0" width="1400" height="1" fill="#272134" fill-opacity="0.5"/>
+<text x="4.0" y="30.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="22" fill="#b14df0" font-weight="bold" letter-spacing="1.0">KICK BUILDER</text>
+<text x="210.0" y="28.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="12" fill="#8d8499">techno kick generator</text>
+<rect x="356.0" y="6.0" width="144.0" height="26.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="365.0" y="23.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#e9e5f2">Industrial</text>
+<path d="M 477.0 17.0 L 482.0 22.0 L 487.0 17.0" fill="none" stroke="#b14df0" stroke-width="2" stroke-linecap="round"/>
+<rect x="506.0" y="6.0" width="89.0" height="26.0" fill="#7419ea" rx="4.0" ry="4.0"/>
+<text x="550.5" y="23.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">ROLL</text>
+<text x="600.0" y="30.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="15" fill="#38d39f" font-weight="bold">KEY Fm</text>
+<circle cx="925.0" cy="19.0" r="14.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 915.10 28.90 A 14.00 14.00 0 0 1 915.91 8.35" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="925.0" y1="19.0" x2="922.4" y2="16.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<text x="925.0" y="47.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499" text-anchor="middle">Chaos  0 layers</text>
+<circle cx="1027.0" cy="19.0" r="14.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 1017.10 28.90 A 14.00 14.00 0 1 1 1039.05 11.87" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="1027.0" y1="19.0" x2="1030.4" y2="17.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<text x="1027.0" y="47.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499" text-anchor="middle">BPM  138</text>
+<rect x="1104.0" y="10.0" width="104.0" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<rect x="1109.0" y="16.0" width="12.0" height="12.0" fill="#3a3348" rx="3.0" ry="3.0"/>
+<text x="1126.0" y="26.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#8d8499">FOLLOW DAW</text>
+<circle cx="1235.0" cy="19.0" r="14.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 1225.10 28.90 A 14.00 14.00 0 0 1 1241.36 6.53" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="1235.0" y1="19.0" x2="1236.8" y2="15.4" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<text x="1235.0" y="47.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499" text-anchor="middle">Master  0.0 dB</text>
+<rect x="1300.0" y="10.0" width="96.0" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<rect x="1305.0" y="16.0" width="12.0" height="12.0" fill="#3a3348" rx="3.0" ry="3.0"/>
+<text x="1322.0" y="26.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#8d8499">AUTO GAIN</text>
+<rect x="2.0" y="50.0" width="116.0" height="26.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="11.0" y="67.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#e9e5f2">1 Beat</text>
+<path d="M 95.0 61.0 L 100.0 66.0 L 105.0 61.0" fill="none" stroke="#b14df0" stroke-width="2" stroke-linecap="round"/>
+<rect x="126.0" y="50.0" width="102.0" height="26.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="135.0" y="67.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#e9e5f2">Keep Pitch</text>
+<path d="M 205.0 61.0 L 210.0 66.0 L 215.0 61.0" fill="none" stroke="#b14df0" stroke-width="2" stroke-linecap="round"/>
+<rect x="238.0" y="56.0" width="112.0" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<rect x="243.0" y="62.0" width="12.0" height="12.0" fill="#3a3348" rx="3.0" ry="3.0"/>
+<text x="260.0" y="72.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#8d8499">BPM STRETCH</text>
+<text x="360.0" y="66.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Align</text>
+<rect x="414.0" y="60.0" width="44.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="414.0" y="60.0" width="22.0" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="432.0" y="59.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="462.0" y="66.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Key Detect</text>
+<rect x="516.0" y="60.0" width="44.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="516.0" y="60.0" width="37.4" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="549.4" y="59.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="1390.0" y="66.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499" text-anchor="end">48.0k  512  2ch</text>
+<rect x="1176.0" y="61.0" width="10.0" height="10.0" fill="#38d39f" rx="5.0" ry="5.0"/>
+<text x="1192.0" y="70.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">MIDI 12</text>
+<rect x="960.0" y="61.0" width="170.0" height="10.0" fill="#1e1a28" rx="3.0" ry="3.0"/>
+<rect x="960.0" y="61.0" width="118.0" height="10.0" fill="#38d39f" rx="3.0" ry="3.0"/>
+<text x="1136.0" y="70.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">OUT</text>
+<rect x="4.0" y="116.0" width="225.3" height="230.0" fill="#1e1a28" rx="6.0" ry="6.0"/>
+<rect x="4.0" y="116.0" width="225.3" height="26.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="4.0" y="136.0" width="225.3" height="6.0" fill="#272134"/>
+<text x="14.0" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="12" fill="#b14df0" font-weight="bold" letter-spacing="0.6">SUB</text>
+<text x="219.3" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#38d39f" text-anchor="end">ON</text>
+<circle cx="41.0" cy="177.0" r="20.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 26.86 191.14 A 20.00 20.00 0 1 1 60.96 175.74" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="41.0" y1="177.0" x2="51.0" y2="176.4" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<text x="18.0" y="221.0" font-family="'DejaVu Sans Mono','Consolas',monospace" font-size="8" fill="#8d8499">sub_deep_104</text>
+<text x="78.0" y="168.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">VOL</text>
+<rect x="118.0" y="162.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="118.0" y="162.0" width="81.5" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="195.5" y="161.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="78.0" y="192.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">PITCH</text>
+<rect x="118.0" y="186.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="118.0" y="186.0" width="29.8" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="143.8" y="185.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="78.0" y="216.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">STRETCH</text>
+<rect x="126.0" y="210.0" width="91.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="126.0" y="210.0" width="54.8" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="176.8" y="209.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="10.0" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="33.2" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">M</text>
+<rect x="60.3" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="83.5" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">S</text>
+<rect x="110.7" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="133.8" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">L</text>
+<rect x="161.0" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="184.2" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">FILE</text>
+<rect x="12.0" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="12.0" y="266.0" width="7.7" height="6.0" fill="#38d39f" rx="3.0" ry="3.0"/>
+<rect x="38.0" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="38.0" y="266.0" width="12.1" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="64.0" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="64.0" y="266.0" width="16.5" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="12.0" y="290.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">TONE</text>
+<rect x="56.0" y="284.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="56.0" y="284.0" width="69.4" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="121.4" y="283.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="12.0" y="312.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">DECAY</text>
+<rect x="56.0" y="306.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="56.0" y="306.0" width="46.3" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="98.3" y="305.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="237.3" y="116.0" width="225.3" height="230.0" fill="#1e1a28" rx="6.0" ry="6.0"/>
+<rect x="237.3" y="116.0" width="225.3" height="26.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="237.3" y="136.0" width="225.3" height="6.0" fill="#272134"/>
+<text x="247.3" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="12" fill="#b14df0" font-weight="bold" letter-spacing="0.6">PUNCH</text>
+<text x="452.7" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#38d39f" text-anchor="end">ON</text>
+<circle cx="274.3" cy="177.0" r="20.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 260.19 191.14 A 20.00 20.00 0 1 1 292.43 168.48" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="274.3" y1="177.0" x2="283.4" y2="172.7" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<text x="251.3" y="221.0" font-family="'DejaVu Sans Mono','Consolas',monospace" font-size="8" fill="#8d8499">punch_body_2</text>
+<text x="311.3" y="168.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">VOL</text>
+<rect x="351.3" y="162.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="351.3" y="162.0" width="73.5" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="420.8" y="161.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="311.3" y="192.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">PITCH</text>
+<rect x="351.3" y="186.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="351.3" y="186.0" width="49.7" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="397.0" y="185.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="311.3" y="216.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">STRETCH</text>
+<rect x="359.3" y="210.0" width="91.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="359.3" y="210.0" width="36.5" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="391.9" y="209.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="243.3" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="266.5" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">M</text>
+<rect x="293.7" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="316.8" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">S</text>
+<rect x="344.0" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="367.2" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">L</text>
+<rect x="394.3" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="417.5" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">FILE</text>
+<rect x="245.3" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="245.3" y="266.0" width="7.7" height="6.0" fill="#38d39f" rx="3.0" ry="3.0"/>
+<rect x="271.3" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="271.3" y="266.0" width="12.1" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="297.3" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="297.3" y="266.0" width="16.5" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="245.3" y="290.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">TONE</text>
+<rect x="289.3" y="284.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="289.3" y="284.0" width="69.4" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="354.8" y="283.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="245.3" y="312.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">DECAY</text>
+<rect x="289.3" y="306.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="289.3" y="306.0" width="46.3" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="331.6" y="305.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="470.7" y="116.0" width="225.3" height="230.0" fill="#1e1a28" rx="6.0" ry="6.0"/>
+<rect x="470.7" y="116.0" width="225.3" height="26.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="470.7" y="136.0" width="225.3" height="6.0" fill="#272134"/>
+<text x="480.7" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="12" fill="#b14df0" font-weight="bold" letter-spacing="0.6">CRUNCH</text>
+<text x="686.0" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#38d39f" text-anchor="end">ON</text>
+<circle cx="507.7" cy="177.0" r="20.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 493.52 191.14 A 20.00 20.00 0 0 1 503.00 157.55" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="507.7" y1="177.0" x2="505.3" y2="167.3" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<text x="484.7" y="221.0" font-family="'DejaVu Sans Mono','Consolas',monospace" font-size="8" fill="#8d8499">crunch_noise</text>
+<text x="544.7" y="168.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">VOL</text>
+<rect x="584.7" y="162.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="584.7" y="162.0" width="44.7" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="625.4" y="161.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="544.7" y="192.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">PITCH</text>
+<rect x="584.7" y="186.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="584.7" y="186.0" width="79.5" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="660.1" y="185.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="544.7" y="216.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">STRETCH</text>
+<rect x="592.7" y="210.0" width="91.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="592.7" y="210.0" width="22.8" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="611.5" y="209.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="476.7" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="499.8" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">M</text>
+<rect x="527.0" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="550.2" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">S</text>
+<rect x="577.3" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="600.5" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">L</text>
+<rect x="627.7" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="650.8" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">FILE</text>
+<rect x="478.7" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="478.7" y="266.0" width="7.7" height="6.0" fill="#38d39f" rx="3.0" ry="3.0"/>
+<rect x="504.7" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="504.7" y="266.0" width="12.1" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="530.7" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="530.7" y="266.0" width="16.5" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="478.7" y="290.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">TONE</text>
+<rect x="522.7" y="284.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="522.7" y="284.0" width="69.4" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="588.1" y="283.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="478.7" y="312.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">DECAY</text>
+<rect x="522.7" y="306.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="522.7" y="306.0" width="46.3" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="565.0" y="305.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="704.0" y="116.0" width="225.3" height="230.0" fill="#1e1a28" rx="6.0" ry="6.0"/>
+<rect x="704.0" y="116.0" width="225.3" height="26.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="704.0" y="136.0" width="225.3" height="6.0" fill="#272134"/>
+<text x="714.0" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="12" fill="#b14df0" font-weight="bold" letter-spacing="0.6">RUMBLE</text>
+<text x="919.3" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#38d39f" text-anchor="end">ON</text>
+<circle cx="741.0" cy="177.0" r="20.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 726.86 191.14 A 20.00 20.00 0 1 1 760.02 183.18" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="741.0" y1="177.0" x2="750.5" y2="180.1" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<text x="718.0" y="221.0" font-family="'DejaVu Sans Mono','Consolas',monospace" font-size="8" fill="#8d8499">rumble_low_5</text>
+<text x="778.0" y="168.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">VOL</text>
+<rect x="818.0" y="162.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="818.0" y="162.0" width="89.4" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="903.4" y="161.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="778.0" y="192.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">PITCH</text>
+<rect x="818.0" y="186.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="818.0" y="186.0" width="19.9" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="833.9" y="185.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="778.0" y="216.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">STRETCH</text>
+<rect x="826.0" y="210.0" width="91.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="826.0" y="210.0" width="63.9" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="885.9" y="209.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="710.0" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="733.2" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">M</text>
+<rect x="760.3" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="783.5" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">S</text>
+<rect x="810.7" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="833.8" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">L</text>
+<rect x="861.0" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="884.2" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">FILE</text>
+<rect x="712.0" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="712.0" y="266.0" width="7.7" height="6.0" fill="#38d39f" rx="3.0" ry="3.0"/>
+<rect x="738.0" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="738.0" y="266.0" width="12.1" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="764.0" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="764.0" y="266.0" width="16.5" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="712.0" y="290.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">TONE</text>
+<rect x="756.0" y="284.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="756.0" y="284.0" width="69.4" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="821.4" y="283.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="712.0" y="312.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">DECAY</text>
+<rect x="756.0" y="306.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="756.0" y="306.0" width="46.3" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="798.3" y="305.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="937.3" y="116.0" width="225.3" height="230.0" fill="#1e1a28" rx="6.0" ry="6.0"/>
+<rect x="937.3" y="116.0" width="225.3" height="26.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="937.3" y="136.0" width="225.3" height="6.0" fill="#272134"/>
+<text x="947.3" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="12" fill="#b14df0" font-weight="bold" letter-spacing="0.6">TOP</text>
+<text x="1152.7" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#38d39f" text-anchor="end">ON</text>
+<circle cx="974.3" cy="177.0" r="20.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 960.19 191.14 A 20.00 20.00 0 0 1 963.62 160.11" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="974.3" y1="177.0" x2="969.0" y2="168.6" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<text x="951.3" y="221.0" font-family="'DejaVu Sans Mono','Consolas',monospace" font-size="8" fill="#8d8499">top_click_31</text>
+<text x="1011.3" y="168.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">VOL</text>
+<rect x="1051.3" y="162.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1051.3" y="162.0" width="37.7" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1085.1" y="161.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="1011.3" y="192.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">PITCH</text>
+<rect x="1051.3" y="186.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1051.3" y="186.0" width="89.4" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1136.7" y="185.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="1011.3" y="216.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">STRETCH</text>
+<rect x="1059.3" y="210.0" width="91.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1059.3" y="210.0" width="13.7" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1069.0" y="209.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="943.3" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="966.5" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">M</text>
+<rect x="993.7" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="1016.8" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">S</text>
+<rect x="1044.0" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="1067.2" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">L</text>
+<rect x="1094.3" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="1117.5" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">FILE</text>
+<rect x="945.3" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="945.3" y="266.0" width="7.7" height="6.0" fill="#38d39f" rx="3.0" ry="3.0"/>
+<rect x="971.3" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="971.3" y="266.0" width="12.1" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="997.3" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="997.3" y="266.0" width="16.5" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="945.3" y="290.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">TONE</text>
+<rect x="989.3" y="284.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="989.3" y="284.0" width="69.4" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1054.8" y="283.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="945.3" y="312.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">DECAY</text>
+<rect x="989.3" y="306.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="989.3" y="306.0" width="46.3" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1031.6" y="305.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="1170.7" y="116.0" width="225.3" height="230.0" fill="#1e1a28" rx="6.0" ry="6.0"/>
+<rect x="1170.7" y="116.0" width="225.3" height="26.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="1170.7" y="136.0" width="225.3" height="6.0" fill="#272134"/>
+<text x="1180.7" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="12" fill="#b14df0" font-weight="bold" letter-spacing="0.6">ENHANCER</text>
+<text x="1386.0" y="134.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#38d39f" text-anchor="end">ON</text>
+<circle cx="1207.7" cy="177.0" r="20.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 1193.52 191.14 A 20.00 20.00 0 0 1 1190.45 166.82" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="1207.7" y1="177.0" x2="1199.1" y2="171.9" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<text x="1184.7" y="221.0" font-family="'DejaVu Sans Mono','Consolas',monospace" font-size="8" fill="#8d8499">enh_airy_402</text>
+<text x="1244.7" y="168.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">VOL</text>
+<rect x="1284.7" y="162.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1284.7" y="162.0" width="27.8" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1308.5" y="161.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="1244.7" y="192.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">PITCH</text>
+<rect x="1284.7" y="186.0" width="99.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1284.7" y="186.0" width="99.3" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1380.0" y="185.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="1244.7" y="216.2" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">STRETCH</text>
+<rect x="1292.7" y="210.0" width="91.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1292.7" y="210.0" width="9.1" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1297.8" y="209.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="1176.7" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="1199.8" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">M</text>
+<rect x="1227.0" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="1250.2" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">S</text>
+<rect x="1277.3" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="1300.5" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">L</text>
+<rect x="1327.7" y="234.0" width="46.3" height="24.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="1350.8" y="249.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">FILE</text>
+<rect x="1178.7" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1178.7" y="266.0" width="7.7" height="6.0" fill="#38d39f" rx="3.0" ry="3.0"/>
+<rect x="1204.7" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1204.7" y="266.0" width="12.1" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1230.7" y="266.0" width="22.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1230.7" y="266.0" width="16.5" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="1178.7" y="290.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">TONE</text>
+<rect x="1222.7" y="284.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1222.7" y="284.0" width="69.4" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1288.1" y="283.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="1178.7" y="312.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">DECAY</text>
+<rect x="1222.7" y="306.0" width="165.3" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1222.7" y="306.0" width="46.3" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1265.0" y="305.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<rect x="4.0" y="356.0" width="1392.0" height="300.0" fill="#1e1a28" rx="6.0" ry="6.0"/>
+<rect x="8.0" y="360.0" width="54.0" height="22.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="35.0" y="374.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#14101a" text-anchor="middle">SUM</text>
+<rect x="66.0" y="360.0" width="54.0" height="22.0" fill="#272134" rx="3.0" ry="3.0"/>
+<text x="93.0" y="374.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">POST</text>
+<rect x="124.0" y="360.0" width="54.0" height="22.0" fill="#272134" rx="3.0" ry="3.0"/>
+<text x="151.0" y="374.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">CLIP</text>
+<rect x="182.0" y="360.0" width="54.0" height="22.0" fill="#272134" rx="3.0" ry="3.0"/>
+<text x="209.0" y="374.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">FULL</text>
+<rect x="240.0" y="360.0" width="54.0" height="22.0" fill="#272134" rx="3.0" ry="3.0"/>
+<text x="267.0" y="374.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">MID</text>
+<rect x="298.0" y="360.0" width="54.0" height="22.0" fill="#272134" rx="3.0" ry="3.0"/>
+<text x="325.0" y="374.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">SIDE</text>
+<rect x="356.0" y="360.0" width="68.0" height="22.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="390.0" y="374.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#14101a" text-anchor="middle">ALL</text>
+<rect x="428.0" y="360.0" width="68.0" height="22.0" fill="#272134" rx="3.0" ry="3.0"/>
+<text x="462.0" y="374.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">SUB</text>
+<rect x="500.0" y="360.0" width="68.0" height="22.0" fill="#272134" rx="3.0" ry="3.0"/>
+<text x="534.0" y="374.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">BODY</text>
+<rect x="572.0" y="360.0" width="68.0" height="22.0" fill="#272134" rx="3.0" ry="3.0"/>
+<text x="606.0" y="374.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2" text-anchor="middle">NO SUB</text>
+<rect x="10.0" y="388.0" width="700.0" height="262.0" fill="#14101a" rx="4.0" ry="4.0"/>
+<line x1="97.5" y1="388.0" x2="97.5" y2="650.0" stroke="#272134" stroke-width="1" stroke-opacity="0.25"/>
+<line x1="185.0" y1="388.0" x2="185.0" y2="650.0" stroke="#272134" stroke-width="1" stroke-opacity="0.25"/>
+<line x1="272.5" y1="388.0" x2="272.5" y2="650.0" stroke="#272134" stroke-width="1" stroke-opacity="0.25"/>
+<line x1="360.0" y1="388.0" x2="360.0" y2="650.0" stroke="#272134" stroke-width="1" stroke-opacity="0.25"/>
+<line x1="447.5" y1="388.0" x2="447.5" y2="650.0" stroke="#272134" stroke-width="1" stroke-opacity="0.25"/>
+<line x1="535.0" y1="388.0" x2="535.0" y2="650.0" stroke="#272134" stroke-width="1" stroke-opacity="0.25"/>
+<line x1="622.5" y1="388.0" x2="622.5" y2="650.0" stroke="#272134" stroke-width="1" stroke-opacity="0.25"/>
+<line x1="10.0" y1="453.5" x2="710.0" y2="453.5" stroke="#272134" stroke-width="1" stroke-opacity="0.25"/>
+<line x1="10.0" y1="519.0" x2="710.0" y2="519.0" stroke="#272134" stroke-width="1" stroke-opacity="0.25"/>
+<line x1="10.0" y1="584.5" x2="710.0" y2="584.5" stroke="#272134" stroke-width="1" stroke-opacity="0.25"/>
+<line x1="10.0" y1="519.0" x2="710.0" y2="519.0" stroke="#272134" stroke-width="1" stroke-opacity="0.6"/>
+<path d="M 10.00 519.00 L 12.33 516.32 L 14.67 513.64 L 17.00 510.95 L 19.33 508.27 L 21.67 505.61 L 24.00 502.98 L 26.33 500.38 L 28.67 497.83 L 31.00 495.33 L 33.33 492.91 L 35.67 490.56 L 38.00 488.30 L 40.33 486.14 L 42.67 484.10 L 45.00 482.19 L 47.33 480.42 L 49.67 478.79 L 52.00 477.33 L 54.33 476.05 L 56.67 474.95 L 59.00 474.05 L 61.33 473.36 L 63.67 472.88 L 66.00 472.63 L 68.33 472.62 L 70.67 472.84 L 73.00 473.31 L 75.33 474.03 L 77.67 474.99 L 80.00 476.21 L 82.33 477.68 L 84.67 479.39 L 87.00 481.35 L 89.33 483.54 L 91.67 485.95 L 94.00 488.57 L 96.33 491.40 L 98.67 494.40 L 101.00 497.57 L 103.33 500.88 L 105.67 504.31 L 108.00 507.83 L 110.33 511.42 L 112.67 515.05 L 115.00 518.69 L 117.33 522.31 L 119.67 525.88 L 122.00 529.35 L 124.33 532.71 L 126.67 535.92 L 129.00 538.93 L 131.33 541.73 L 133.67 544.28 L 136.00 546.55 L 138.33 548.51 L 140.67 550.14 L 143.00 551.42 L 145.33 552.33 L 147.67 552.85 L 150.00 552.98 L 152.33 552.70 L 154.67 552.02 L 157.00 550.94 L 159.33 549.48 L 161.67 547.63 L 164.00 545.44 L 166.33 542.91 L 168.67 540.09 L 171.00 537.00 L 173.33 533.69 L 175.67 530.21 L 178.00 526.59 L 180.33 522.90 L 182.67 519.19 L 185.00 515.51 L 187.33 511.92 L 189.67 508.48 L 192.00 505.24 L 194.33 502.25 L 196.67 499.57 L 199.00 497.25 L 201.33 495.32 L 203.67 493.82 L 206.00 492.78 L 208.33 492.22 L 210.67 492.14 L 213.00 492.57 L 215.33 493.49 L 217.67 494.87 L 220.00 496.71 L 222.33 498.97 L 224.67 501.60 L 227.00 504.55 L 229.33 507.76 L 231.67 511.17 L 234.00 514.71 L 236.33 518.30 L 238.67 521.86 L 241.00 525.32 L 243.33 528.60 L 245.67 531.63 L 248.00 534.33 L 250.33 536.64 L 252.67 538.51 L 255.00 539.89 L 257.33 540.76 L 259.67 541.07 L 262.00 540.84 L 264.33 540.06 L 266.67 538.75 L 269.00 536.95 L 271.33 534.70 L 273.67 532.06 L 276.00 529.10 L 278.33 525.91 L 280.67 522.56 L 283.00 519.16 L 285.33 515.79 L 287.67 512.56 L 290.00 509.55 L 292.33 506.86 L 294.67 504.56 L 297.00 502.73 L 299.33 501.41 L 301.67 500.65 L 304.00 500.46 L 306.33 500.87 L 308.67 501.84 L 311.00 503.36 L 313.33 505.36 L 315.67 507.79 L 318.00 510.56 L 320.33 513.57 L 322.67 516.74 L 325.00 519.94 L 327.33 523.06 L 329.67 526.00 L 332.00 528.65 L 334.33 530.92 L 336.67 532.73 L 339.00 534.00 L 341.33 534.70 L 343.67 534.80 L 346.00 534.30 L 348.33 533.22 L 350.67 531.60 L 353.00 529.51 L 355.33 527.03 L 357.67 524.26 L 360.00 521.31 L 362.33 518.32 L 364.67 515.39 L 367.00 512.65 L 369.33 510.22 L 371.67 508.20 L 374.00 506.66 L 376.33 505.69 L 378.67 505.31 L 381.00 505.55 L 383.33 506.38 L 385.67 507.77 L 388.00 509.66 L 390.33 511.95 L 392.67 514.53 L 395.00 517.29 L 397.33 520.09 L 399.67 522.80 L 402.00 525.28 L 404.33 527.43 L 406.67 529.13 L 409.00 530.30 L 411.33 530.88 L 413.67 530.86 L 416.00 530.23 L 418.33 529.03 L 420.67 527.33 L 423.00 525.21 L 425.33 522.80 L 427.67 520.22 L 430.00 517.60 L 432.33 515.11 L 434.67 512.86 L 437.00 510.99 L 439.33 509.59 L 441.67 508.74 L 444.00 508.49 L 446.33 508.85 L 448.67 509.78 L 451.00 511.24 L 453.33 513.14 L 455.67 515.36 L 458.00 517.76 L 460.33 520.20 L 462.67 522.53 L 465.00 524.61 L 467.33 526.31 L 469.67 527.53 L 472.00 528.19 L 474.33 528.26 L 476.67 527.74 L 479.00 526.66 L 481.33 525.10 L 483.67 523.17 L 486.00 520.98 L 488.33 518.70 L 490.67 516.48 L 493.00 514.45 L 495.33 512.77 L 497.67 511.54 L 500.00 510.85 L 502.33 510.74 L 504.67 511.21 L 507.00 512.23 L 509.33 513.71 L 511.67 515.56 L 514.00 517.62 L 516.33 519.75 L 518.67 521.80 L 521.00 523.61 L 523.33 525.04 L 525.67 525.99 L 528.00 526.40 L 530.33 526.24 L 532.67 525.52 L 535.00 524.30 L 537.33 522.69 L 539.67 520.82 L 542.00 518.82 L 544.33 516.88 L 546.67 515.13 L 549.00 513.73 L 551.33 512.78 L 553.67 512.36 L 556.00 512.49 L 558.33 513.17 L 560.67 514.32 L 563.00 515.86 L 565.33 517.64 L 567.67 519.50 L 570.00 521.30 L 572.33 522.86 L 574.67 524.07 L 577.00 524.80 L 579.33 525.01 L 581.67 524.67 L 584.00 523.83 L 586.33 522.56 L 588.67 520.99 L 591.00 519.26 L 593.33 517.53 L 595.67 515.97 L 598.00 514.72 L 600.33 513.89 L 602.67 513.56 L 605.00 513.76 L 607.33 514.46 L 609.67 515.59 L 612.00 517.04 L 614.33 518.66 L 616.67 520.28 L 619.00 521.75 L 621.33 522.92 L 623.67 523.67 L 626.00 523.94 L 628.33 523.70 L 630.67 522.97 L 633.00 521.85 L 635.33 520.45 L 637.67 518.92 L 640.00 517.42 L 642.33 516.12 L 644.67 515.14 L 647.00 514.60 L 649.33 514.54 L 651.67 514.97 L 654.00 515.83 L 656.33 517.03 L 658.67 518.43 L 661.00 519.87 L 663.33 521.19 L 665.67 522.24 L 668.00 522.90 L 670.33 523.10 L 672.67 522.83 L 675.00 522.12 L 677.33 521.06 L 679.67 519.77 L 682.00 518.41 L 684.33 517.15 L 686.67 516.13 L 689.00 515.47 L 691.33 515.25 L 693.67 515.48 L 696.00 516.15 L 698.33 517.15 L 700.67 518.37 L 703.00 519.64 L 705.33 520.81 L 707.67 521.74 L 710.00 522.30 " fill="none" stroke="#b14df0" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.95"/>
+<path d="M 10.00 519.00 L 12.33 516.32 L 14.67 513.64 L 17.00 510.95 L 19.33 508.27 L 21.67 505.61 L 24.00 502.98 L 26.33 500.38 L 28.67 497.83 L 31.00 495.33 L 33.33 492.91 L 35.67 490.56 L 38.00 488.30 L 40.33 486.14 L 42.67 484.10 L 45.00 482.19 L 47.33 480.42 L 49.67 478.79 L 52.00 477.33 L 54.33 476.05 L 56.67 474.95 L 59.00 474.05 L 61.33 473.36 L 63.67 472.88 L 66.00 472.63 L 68.33 472.62 L 70.67 472.84 L 73.00 473.31 L 75.33 474.03 L 77.67 474.99 L 80.00 476.21 L 82.33 477.68 L 84.67 479.39 L 87.00 481.35 L 89.33 483.54 L 91.67 485.95 L 94.00 488.57 L 96.33 491.40 L 98.67 494.40 L 101.00 497.57 L 103.33 500.88 L 105.67 504.31 L 108.00 507.83 L 110.33 511.42 L 112.67 515.05 L 115.00 518.69 L 117.33 522.31 L 119.67 525.88 L 122.00 529.35 L 124.33 532.71 L 126.67 535.92 L 129.00 538.93 L 131.33 541.73 L 133.67 544.28 L 136.00 546.55 L 138.33 548.51 L 140.67 550.14 L 143.00 551.42 L 145.33 552.33 L 147.67 552.85 L 150.00 552.98 L 152.33 552.70 L 154.67 552.02 L 157.00 550.94 L 159.33 549.48 L 161.67 547.63 L 164.00 545.44 L 166.33 542.91 L 168.67 540.09 L 171.00 537.00 L 173.33 533.69 L 175.67 530.21 L 178.00 526.59 L 180.33 522.90 L 182.67 519.19 L 185.00 515.51 L 187.33 511.92 L 189.67 508.48 L 192.00 505.24 L 194.33 502.25 L 196.67 499.57 L 199.00 497.25 L 201.33 495.32 L 203.67 493.82 L 206.00 492.78 L 208.33 492.22 L 210.67 492.14 L 213.00 492.57 L 215.33 493.49 L 217.67 494.87 L 220.00 496.71 L 222.33 498.97 L 224.67 501.60 L 227.00 504.55 L 229.33 507.76 L 231.67 511.17 L 234.00 514.71 L 236.33 518.30 L 238.67 521.86 L 241.00 525.32 L 243.33 528.60 L 245.67 531.63 L 248.00 534.33 L 250.33 536.64 L 252.67 538.51 L 255.00 539.89 L 257.33 540.76 L 259.67 541.07 L 262.00 540.84 L 264.33 540.06 L 266.67 538.75 L 269.00 536.95 L 271.33 534.70 L 273.67 532.06 L 276.00 529.10 L 278.33 525.91 L 280.67 522.56 L 283.00 519.16 L 285.33 515.79 L 287.67 512.56 L 290.00 509.55 L 292.33 506.86 L 294.67 504.56 L 297.00 502.73 L 299.33 501.41 L 301.67 500.65 L 304.00 500.46 L 306.33 500.87 L 308.67 501.84 L 311.00 503.36 L 313.33 505.36 L 315.67 507.79 L 318.00 510.56 L 320.33 513.57 L 322.67 516.74 L 325.00 519.94 L 327.33 523.06 L 329.67 526.00 L 332.00 528.65 L 334.33 530.92 L 336.67 532.73 L 339.00 534.00 L 341.33 534.70 L 343.67 534.80 L 346.00 534.30 L 348.33 533.22 L 350.67 531.60 L 353.00 529.51 L 355.33 527.03 L 357.67 524.26 L 360.00 521.31 L 362.33 518.32 L 364.67 515.39 L 367.00 512.65 L 369.33 510.22 L 371.67 508.20 L 374.00 506.66 L 376.33 505.69 L 378.67 505.31 L 381.00 505.55 L 383.33 506.38 L 385.67 507.77 L 388.00 509.66 L 390.33 511.95 L 392.67 514.53 L 395.00 517.29 L 397.33 520.09 L 399.67 522.80 L 402.00 525.28 L 404.33 527.43 L 406.67 529.13 L 409.00 530.30 L 411.33 530.88 L 413.67 530.86 L 416.00 530.23 L 418.33 529.03 L 420.67 527.33 L 423.00 525.21 L 425.33 522.80 L 427.67 520.22 L 430.00 517.60 L 432.33 515.11 L 434.67 512.86 L 437.00 510.99 L 439.33 509.59 L 441.67 508.74 L 444.00 508.49 L 446.33 508.85 L 448.67 509.78 L 451.00 511.24 L 453.33 513.14 L 455.67 515.36 L 458.00 517.76 L 460.33 520.20 L 462.67 522.53 L 465.00 524.61 L 467.33 526.31 L 469.67 527.53 L 472.00 528.19 L 474.33 528.26 L 476.67 527.74 L 479.00 526.66 L 481.33 525.10 L 483.67 523.17 L 486.00 520.98 L 488.33 518.70 L 490.67 516.48 L 493.00 514.45 L 495.33 512.77 L 497.67 511.54 L 500.00 510.85 L 502.33 510.74 L 504.67 511.21 L 507.00 512.23 L 509.33 513.71 L 511.67 515.56 L 514.00 517.62 L 516.33 519.75 L 518.67 521.80 L 521.00 523.61 L 523.33 525.04 L 525.67 525.99 L 528.00 526.40 L 530.33 526.24 L 532.67 525.52 L 535.00 524.30 L 537.33 522.69 L 539.67 520.82 L 542.00 518.82 L 544.33 516.88 L 546.67 515.13 L 549.00 513.73 L 551.33 512.78 L 553.67 512.36 L 556.00 512.49 L 558.33 513.17 L 560.67 514.32 L 563.00 515.86 L 565.33 517.64 L 567.67 519.50 L 570.00 521.30 L 572.33 522.86 L 574.67 524.07 L 577.00 524.80 L 579.33 525.01 L 581.67 524.67 L 584.00 523.83 L 586.33 522.56 L 588.67 520.99 L 591.00 519.26 L 593.33 517.53 L 595.67 515.97 L 598.00 514.72 L 600.33 513.89 L 602.67 513.56 L 605.00 513.76 L 607.33 514.46 L 609.67 515.59 L 612.00 517.04 L 614.33 518.66 L 616.67 520.28 L 619.00 521.75 L 621.33 522.92 L 623.67 523.67 L 626.00 523.94 L 628.33 523.70 L 630.67 522.97 L 633.00 521.85 L 635.33 520.45 L 637.67 518.92 L 640.00 517.42 L 642.33 516.12 L 644.67 515.14 L 647.00 514.60 L 649.33 514.54 L 651.67 514.97 L 654.00 515.83 L 656.33 517.03 L 658.67 518.43 L 661.00 519.87 L 663.33 521.19 L 665.67 522.24 L 668.00 522.90 L 670.33 523.10 L 672.67 522.83 L 675.00 522.12 L 677.33 521.06 L 679.67 519.77 L 682.00 518.41 L 684.33 517.15 L 686.67 516.13 L 689.00 515.47 L 691.33 515.25 L 693.67 515.48 L 696.00 516.15 L 698.33 517.15 L 700.67 518.37 L 703.00 519.64 L 705.33 520.81 L 707.67 521.74 L 710.00 522.30 " fill="none" stroke="#7419ea" stroke-width="1" stroke-opacity="0.35"/>
+<text x="18.0" y="406.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">kick waveform</text>
+<rect x="720.0" y="388.0" width="660.0" height="262.0" fill="#14101a" rx="4.0" ry="4.0"/>
+<rect x="728.0" y="512.4" width="8.1" height="127.6" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="738.1" y="419.0" width="8.1" height="221.0" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="748.1" y="516.2" width="8.1" height="123.8" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="758.2" y="448.2" width="8.1" height="191.8" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="768.2" y="510.2" width="8.1" height="129.8" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="778.3" y="482.0" width="8.1" height="158.0" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="788.4" y="500.5" width="8.1" height="139.5" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="798.4" y="514.5" width="8.1" height="125.5" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="808.5" y="492.9" width="8.1" height="147.1" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="818.6" y="540.7" width="8.1" height="99.3" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="828.6" y="491.7" width="8.1" height="148.3" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="838.7" y="557.5" width="8.1" height="82.5" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="848.8" y="498.6" width="8.1" height="141.4" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="858.8" y="564.7" width="8.1" height="75.3" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="868.9" y="513.1" width="8.1" height="126.9" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="878.9" y="564.0" width="8.1" height="76.0" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="889.0" y="532.4" width="8.1" height="107.6" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="899.1" y="559.0" width="8.1" height="81.0" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="909.1" y="552.9" width="8.1" height="87.1" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="919.2" y="553.2" width="8.1" height="86.8" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="929.2" y="571.3" width="8.1" height="68.7" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="939.3" y="550.0" width="8.1" height="90.0" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="949.4" y="584.9" width="8.1" height="55.1" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="959.4" y="551.4" width="8.1" height="88.6" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="969.5" y="592.5" width="8.1" height="47.5" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="979.6" y="557.6" width="8.1" height="82.4" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="989.6" y="594.7" width="8.1" height="45.3" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="999.7" y="567.8" width="8.1" height="72.2" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1009.8" y="592.9" width="8.1" height="47.1" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1019.8" y="580.1" width="8.1" height="59.9" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1029.9" y="589.4" width="8.1" height="50.6" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1039.9" y="592.2" width="8.1" height="47.8" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1050.0" y="586.4" width="8.1" height="53.6" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1060.1" y="602.3" width="8.1" height="37.7" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1070.1" y="585.5" width="8.1" height="54.5" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1080.2" y="609.0" width="8.1" height="31.0" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1090.2" y="587.6" width="8.1" height="52.4" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1100.3" y="612.2" width="8.1" height="27.8" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1110.4" y="592.5" width="8.1" height="47.5" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1120.4" y="612.3" width="8.1" height="27.7" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1130.5" y="599.4" width="8.1" height="40.6" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1140.6" y="610.6" width="8.1" height="29.4" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1150.6" y="606.9" width="8.1" height="33.1" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1160.7" y="608.5" width="8.1" height="31.5" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1170.8" y="613.9" width="8.1" height="26.1" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1180.8" y="607.1" width="8.1" height="32.9" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1190.9" y="619.1" width="8.1" height="20.9" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1200.9" y="607.3" width="8.1" height="32.7" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1211.0" y="622.3" width="8.1" height="17.7" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1221.1" y="609.3" width="8.1" height="30.7" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1231.1" y="623.4" width="8.1" height="16.6" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1241.2" y="612.9" width="8.1" height="27.1" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1251.2" y="622.9" width="8.1" height="17.1" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1261.3" y="617.3" width="8.1" height="22.7" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1271.4" y="621.7" width="8.1" height="18.3" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1281.4" y="621.8" width="8.1" height="18.2" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1291.5" y="620.5" width="8.1" height="19.5" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1301.6" y="625.7" width="8.1" height="14.3" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1311.6" y="620.0" width="8.1" height="20.0" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1321.7" y="628.3" width="8.1" height="11.7" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1331.8" y="620.6" width="8.1" height="19.4" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1341.8" y="629.7" width="8.1" height="10.3" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1351.9" y="622.2" width="8.1" height="17.8" fill="#7419ea" rx="1.0" ry="1.0"/>
+<rect x="1361.9" y="629.9" width="8.1" height="10.1" fill="#7419ea" rx="1.0" ry="1.0"/>
+<text x="728.0" y="406.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">spectrum</text>
+<rect x="2.0" y="664.0" width="1396.0" height="232.0" fill="#1e1a28" rx="6.0" ry="6.0"/>
+<rect x="8.0" y="670.0" width="258.0" height="220.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="8.0" y="670.0" width="258.0" height="24.0" fill="#1f1a2c" rx="6.0" ry="6.0"/>
+<rect x="8.0" y="688.0" width="258.0" height="6.0" fill="#1f1a2c"/>
+<text x="18.0" y="687.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#e9e5f2" font-weight="bold">Distortion</text>
+<rect x="232.0" y="674.0" width="20.0" height="16.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="242.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#14101a" font-weight="bold" text-anchor="middle">P</text>
+<text x="188.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="8" fill="#8d8499" text-anchor="middle">▲</text>
+<text x="208.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="8" fill="#8d8499" text-anchor="middle">▼</text>
+<text x="18.0" y="714.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">MIX</text>
+<rect x="52.0" y="708.0" width="204.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="52.0" y="708.0" width="153.0" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="201.0" y="707.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="18.0" y="738.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Drive</text>
+<rect x="72.0" y="732.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="72.0" y="732.0" width="101.2" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="169.2" y="731.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="18.0" y="764.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Tone</text>
+<rect x="72.0" y="758.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="72.0" y="758.0" width="73.6" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="141.6" y="757.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="18.0" y="790.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Mix</text>
+<rect x="72.0" y="784.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="72.0" y="784.0" width="55.2" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="123.2" y="783.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="18.0" y="814.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">preset</text>
+<rect x="18.0" y="820.0" width="168.0" height="22.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="27.0" y="834.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2">Crush</text>
+<path d="M 163.0 829.0 L 168.0 834.0 L 173.0 829.0" fill="none" stroke="#b14df0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="42.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 28.56 885.44 A 19.00 19.00 0 0 1 42.00 853.00" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="42.0" y1="872.0" x2="42.0" y2="863.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="96.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 82.56 885.44 A 19.00 19.00 0 0 1 83.66 857.55" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="96.0" y1="872.0" x2="90.2" y2="865.2" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="150.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 136.56 885.44 A 19.00 19.00 0 0 1 158.63 855.07" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="150.0" y1="872.0" x2="154.1" y2="864.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<rect x="180.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="180.0" y="878.0" width="6.0" height="0.0" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="190.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="190.0" y="875.8" width="6.0" height="0.2" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="200.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="200.0" y="873.7" width="6.0" height="0.3" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="210.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="210.0" y="871.5" width="6.0" height="0.5" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="220.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="220.0" y="869.4" width="6.0" height="0.6" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="230.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="230.0" y="867.2" width="6.0" height="0.8" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="240.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="240.0" y="865.0" width="6.0" height="1.0" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="250.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="250.0" y="862.9" width="6.0" height="0.1" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="276.0" y="670.0" width="258.0" height="220.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="276.0" y="670.0" width="258.0" height="24.0" fill="#1f1a2c" rx="6.0" ry="6.0"/>
+<rect x="276.0" y="688.0" width="258.0" height="6.0" fill="#1f1a2c"/>
+<text x="286.0" y="687.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#e9e5f2" font-weight="bold">Equalizer</text>
+<rect x="500.0" y="674.0" width="20.0" height="16.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="510.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#14101a" font-weight="bold" text-anchor="middle">P</text>
+<text x="456.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="8" fill="#8d8499" text-anchor="middle">▲</text>
+<text x="476.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="8" fill="#8d8499" text-anchor="middle">▼</text>
+<text x="286.0" y="714.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">MIX</text>
+<rect x="320.0" y="708.0" width="204.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="320.0" y="708.0" width="153.0" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="469.0" y="707.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="286.0" y="738.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Low</text>
+<rect x="340.0" y="732.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="340.0" y="732.0" width="55.2" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="391.2" y="731.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="286.0" y="764.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Mid</text>
+<rect x="340.0" y="758.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="340.0" y="758.0" width="92.0" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="428.0" y="757.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="286.0" y="790.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">High</text>
+<rect x="340.0" y="784.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="340.0" y="784.0" width="114.1" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="450.1" y="783.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="286.0" y="814.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">preset</text>
+<rect x="286.0" y="820.0" width="168.0" height="22.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="295.0" y="834.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2">Scoop</text>
+<path d="M 431.0 829.0 L 436.0 834.0 L 441.0 829.0" fill="none" stroke="#b14df0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="310.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 296.56 885.44 A 19.00 19.00 0 0 1 310.00 853.00" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="310.0" y1="872.0" x2="310.0" y2="863.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="364.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 350.56 885.44 A 19.00 19.00 0 0 1 351.66 857.55" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="364.0" y1="872.0" x2="358.2" y2="865.2" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="418.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 404.56 885.44 A 19.00 19.00 0 0 1 426.63 855.07" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="418.0" y1="872.0" x2="422.1" y2="864.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<rect x="448.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="448.0" y="878.0" width="6.0" height="0.0" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="458.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="458.0" y="875.8" width="6.0" height="0.2" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="468.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="468.0" y="873.7" width="6.0" height="0.3" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="478.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="478.0" y="871.5" width="6.0" height="0.5" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="488.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="488.0" y="869.4" width="6.0" height="0.6" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="498.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="498.0" y="867.2" width="6.0" height="0.8" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="508.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="508.0" y="865.0" width="6.0" height="1.0" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="518.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="518.0" y="862.9" width="6.0" height="0.1" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="544.0" y="670.0" width="258.0" height="220.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="544.0" y="670.0" width="258.0" height="24.0" fill="#1f1a2c" rx="6.0" ry="6.0"/>
+<rect x="544.0" y="688.0" width="258.0" height="6.0" fill="#1f1a2c"/>
+<text x="554.0" y="687.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#e9e5f2" font-weight="bold">Mid/Side EQ</text>
+<rect x="768.0" y="674.0" width="20.0" height="16.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="778.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#14101a" font-weight="bold" text-anchor="middle">P</text>
+<text x="724.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="8" fill="#8d8499" text-anchor="middle">▲</text>
+<text x="744.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="8" fill="#8d8499" text-anchor="middle">▼</text>
+<text x="554.0" y="714.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">MIX</text>
+<rect x="588.0" y="708.0" width="204.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="588.0" y="708.0" width="153.0" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="737.0" y="707.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="554.0" y="738.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Width</text>
+<rect x="608.0" y="732.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="608.0" y="732.0" width="92.0" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="696.0" y="731.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="554.0" y="764.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Mid F</text>
+<rect x="608.0" y="758.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="608.0" y="758.0" width="73.6" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="677.6" y="757.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="554.0" y="790.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Gain</text>
+<rect x="608.0" y="784.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="608.0" y="784.0" width="36.8" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="640.8" y="783.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="554.0" y="814.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">preset</text>
+<rect x="554.0" y="820.0" width="168.0" height="22.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="563.0" y="834.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2">Wide</text>
+<path d="M 699.0 829.0 L 704.0 834.0 L 709.0 829.0" fill="none" stroke="#b14df0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="578.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 564.56 885.44 A 19.00 19.00 0 0 1 578.00 853.00" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="578.0" y1="872.0" x2="578.0" y2="863.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="632.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 618.56 885.44 A 19.00 19.00 0 0 1 619.66 857.55" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="632.0" y1="872.0" x2="626.2" y2="865.2" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="686.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 672.56 885.44 A 19.00 19.00 0 0 1 694.63 855.07" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="686.0" y1="872.0" x2="690.1" y2="864.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<rect x="716.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="716.0" y="878.0" width="6.0" height="0.0" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="726.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="726.0" y="875.8" width="6.0" height="0.2" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="736.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="736.0" y="873.7" width="6.0" height="0.3" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="746.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="746.0" y="871.5" width="6.0" height="0.5" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="756.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="756.0" y="869.4" width="6.0" height="0.6" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="766.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="766.0" y="867.2" width="6.0" height="0.8" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="776.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="776.0" y="865.0" width="6.0" height="1.0" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="786.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="786.0" y="862.9" width="6.0" height="0.1" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="812.0" y="670.0" width="258.0" height="220.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="812.0" y="670.0" width="258.0" height="24.0" fill="#1f1a2c" rx="6.0" ry="6.0"/>
+<rect x="812.0" y="688.0" width="258.0" height="6.0" fill="#1f1a2c"/>
+<text x="822.0" y="687.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#e9e5f2" font-weight="bold">Kick Shaper</text>
+<rect x="1036.0" y="674.0" width="20.0" height="16.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="1046.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#14101a" font-weight="bold" text-anchor="middle">P</text>
+<text x="992.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="8" fill="#8d8499" text-anchor="middle">▲</text>
+<text x="1012.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="8" fill="#8d8499" text-anchor="middle">▼</text>
+<text x="822.0" y="714.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">MIX</text>
+<rect x="856.0" y="708.0" width="204.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="856.0" y="708.0" width="153.0" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1005.0" y="707.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="822.0" y="738.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Drive</text>
+<rect x="876.0" y="732.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="876.0" y="732.0" width="128.8" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1000.8" y="731.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="822.0" y="764.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Tight</text>
+<rect x="876.0" y="758.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="876.0" y="758.0" width="82.8" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="954.8" y="757.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="822.0" y="790.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Clip</text>
+<rect x="876.0" y="784.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="876.0" y="784.0" width="22.1" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="894.1" y="783.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="822.0" y="814.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">preset</text>
+<rect x="822.0" y="820.0" width="168.0" height="22.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="831.0" y="834.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2">Punch</text>
+<path d="M 967.0 829.0 L 972.0 834.0 L 977.0 829.0" fill="none" stroke="#b14df0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="846.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 832.56 885.44 A 19.00 19.00 0 0 1 846.00 853.00" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="846.0" y1="872.0" x2="846.0" y2="863.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="900.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 886.56 885.44 A 19.00 19.00 0 0 1 887.66 857.55" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="900.0" y1="872.0" x2="894.2" y2="865.2" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="954.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 940.56 885.44 A 19.00 19.00 0 0 1 962.63 855.07" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="954.0" y1="872.0" x2="958.1" y2="864.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<rect x="984.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="984.0" y="878.0" width="6.0" height="0.0" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="994.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="994.0" y="875.8" width="6.0" height="0.2" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1004.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1004.0" y="873.7" width="6.0" height="0.3" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1014.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1014.0" y="871.5" width="6.0" height="0.5" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1024.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1024.0" y="869.4" width="6.0" height="0.6" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1034.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1034.0" y="867.2" width="6.0" height="0.8" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1044.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1044.0" y="865.0" width="6.0" height="1.0" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1054.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1054.0" y="862.9" width="6.0" height="0.1" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1080.0" y="670.0" width="258.0" height="220.0" fill="#272134" rx="6.0" ry="6.0"/>
+<rect x="1080.0" y="670.0" width="258.0" height="24.0" fill="#1f1a2c" rx="6.0" ry="6.0"/>
+<rect x="1080.0" y="688.0" width="258.0" height="6.0" fill="#1f1a2c"/>
+<text x="1090.0" y="687.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="11" fill="#e9e5f2" font-weight="bold">Transient Shaper</text>
+<rect x="1304.0" y="674.0" width="20.0" height="16.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<text x="1314.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#14101a" font-weight="bold" text-anchor="middle">P</text>
+<text x="1260.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="8" fill="#8d8499" text-anchor="middle">▲</text>
+<text x="1280.0" y="686.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="8" fill="#8d8499" text-anchor="middle">▼</text>
+<text x="1090.0" y="714.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">MIX</text>
+<rect x="1124.0" y="708.0" width="204.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1124.0" y="708.0" width="153.0" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1273.0" y="707.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="1090.0" y="738.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Attack</text>
+<rect x="1144.0" y="732.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1144.0" y="732.0" width="55.2" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1195.2" y="731.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="1090.0" y="764.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Body</text>
+<rect x="1144.0" y="758.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1144.0" y="758.0" width="101.2" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1241.2" y="757.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="1090.0" y="790.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#8d8499">Mix</text>
+<rect x="1144.0" y="784.0" width="184.0" height="6.0" fill="#272134" rx="3.0" ry="3.0"/>
+<rect x="1144.0" y="784.0" width="73.6" height="6.0" fill="#7419ea" rx="3.0" ry="3.0"/>
+<rect x="1213.6" y="783.0" width="8.0" height="8.0" fill="#e9e5f2" rx="2.0" ry="2.0"/>
+<text x="1090.0" y="814.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499">preset</text>
+<rect x="1090.0" y="820.0" width="168.0" height="22.0" fill="#272134" rx="4.0" ry="4.0"/>
+<text x="1099.0" y="834.6" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="10" fill="#e9e5f2">Snap</text>
+<path d="M 1235.0 829.0 L 1240.0 834.0 L 1245.0 829.0" fill="none" stroke="#b14df0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1114.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 1100.56 885.44 A 19.00 19.00 0 0 1 1114.00 853.00" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="1114.0" y1="872.0" x2="1114.0" y2="863.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1168.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 1154.56 885.44 A 19.00 19.00 0 0 1 1155.66 857.55" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="1168.0" y1="872.0" x2="1162.2" y2="865.2" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1222.0" cy="872.0" r="19.0" fill="none" stroke="#272134" stroke-width="4"/>
+<path d="M 1208.56 885.44 A 19.00 19.00 0 0 1 1230.63 855.07" fill="none" stroke="#7419ea" stroke-width="4" stroke-linecap="round"/>
+<line x1="1222.0" y1="872.0" x2="1226.1" y2="864.0" stroke="#e9e5f2" stroke-width="3" stroke-linecap="round"/>
+<rect x="1252.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1252.0" y="878.0" width="6.0" height="0.0" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1262.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1262.0" y="875.8" width="6.0" height="0.2" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1272.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1272.0" y="873.7" width="6.0" height="0.3" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1282.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1282.0" y="871.5" width="6.0" height="0.5" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1292.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1292.0" y="869.4" width="6.0" height="0.6" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1302.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1302.0" y="867.2" width="6.0" height="0.8" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1312.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1312.0" y="865.0" width="6.0" height="1.0" fill="#38d39f" rx="2.0" ry="2.0"/>
+<rect x="1322.0" y="860.0" width="6.0" height="24.0" fill="#1e1a28" rx="2.0" ry="2.0"/>
+<rect x="1322.0" y="862.9" width="6.0" height="0.1" fill="#38d39f" rx="2.0" ry="2.0"/>
+<text x="1386.0" y="892.0" font-family="'DejaVu Sans','Segoe UI',Arial,Helvetica,sans-serif" font-size="9" fill="#8d8499" text-anchor="end">9 modules</text>
+</svg>
