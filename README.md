@@ -33,11 +33,38 @@ length, key detection, auto gain and a live visualiser.
 * **Beat handling** - kick length of 1 beat or full sample, BPM stretch, keep pitch or repitch,
   tempo follow, and an align blend that pulls the part transients together.
 
-## Releases
+## Try it on Windows (no build needed)
 
-Prebuilt Windows binaries (VST3 bundle and the standalone app) are attached to the
-Releases page of this repository. They are built with the JUCE 7 release, because
-JUCE 8 needs a Windows SDK header that mingw-w64 does not ship.
+The prebuilt package is stored **in this repository**, so anybody can grab it and
+test it straight away:
+
+```bash
+git clone https://github.com/mardrake/KickBuilder.git
+cd KickBuilder
+python3 tools/unpack_windows_build.py
+```
+
+```powershell
+git clone https://github.com/mardrake/KickBuilder.git
+cd KickBuilder
+powershell -ExecutionPolicy Bypass -File tools\unpack_windows_build.ps1
+```
+
+That writes `dist/KickBuilder-Windows-x64.zip` - the VST3 bundle (`Kick Builder.vst3`),
+the standalone application and the README. Unzip it, copy `Kick Builder.vst3` into
+`C:\Program Files\Common Files\VST3\` and rescan the plug-ins in the DAW.
+
+Why base64? The GitHub contents API only accepts text, so the ZIP is kept as 31 chunks
+in [`dist/windows-x64/`](dist/windows-x64). The SHA-256 of the decoded ZIP is listed in
+`dist/windows-x64/SHA256SUMS.txt`:
+
+```
+fdfeb1a91bdf3c0975bd2d087a623b4afcf1368a7704a0ec8eec9902406955f4  KickBuilder-Windows-x64.zip
+```
+
+The binaries are built with the JUCE 7 release, because JUCE 8 needs a Windows SDK
+header that mingw-w64 does not ship. The same package is attached to the Releases page
+of this repository.
 
 ## Build
 
